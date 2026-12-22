@@ -1,0 +1,6 @@
+channel,view_item_users,add_to_cart_users,begin_checkout_users,purchase_users,view_to_cart_conv_pct,view_to_cart_dropoff_pct,cart_to_checkout_conv_pct,checkout_to_purchase_conv_pct,overall_view_to_purchase_pct
+Organic Search,22032,4295,1676,952,19.49,80.51,39.02,56.8,4.32
+Direct,14283,2989,1177,661,20.93,79.07,39.38,56.16,4.63
+Other,12024,2581,1066,596,21.47,78.53,41.3,55.91,4.96
+Referral,10005,2116,892,521,21.15,78.85,42.16,58.41,5.21
+Paid Search,2908,557,223,126,19.15,80.85,40.04,56.5,4.33
