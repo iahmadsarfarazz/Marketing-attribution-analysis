@@ -1,22 +1,34 @@
 # Marketing Attribution & Funnel Analysis
 
-**BigQuery · SQL · Looker Studio · Power BI · GA4**
+**BigQuery · SQL · Power BI · GA4**
 
 Ad platforms, GA4, Shopify and the CRM rarely agree. This case study reconciles them for a fictional DTC wellness brand (Q3 2026, sample data) and recommends a Q4 budget.
 
-**[Live dashboard](ADD_LOOKER_LINK)** · **[Video walkthrough](ADD_LOOM_LINK)**
+**[Video walkthrough](ADD_LOOM_LINK)**
+
+![Cross-platform performance](Dashboard/page2.png)
 
 ## Key findings
+
+**Total ad spend $159.03K · Shopify-mapped revenue $1.24M · Blended ROAS 7.81x**
 
 | Channel | Ad spend | Shopify-mapped revenue | ROAS | Q4 recommendation |
 |---|---|---|---|---|
 | Google Ads | $66.1K | $537.7K | 8.13x | Increase 15% |
-| Meta Ads | — | $330.6K | 7.44x | Increase 10% |
-| TikTok Ads | — | — | — | Hold until tracking is checked |
-| Snapchat Ads | — | $64.2K | 7.09x | Test a 15% reduction |
+| Meta Ads | ~$44.4K | $330.6K | 7.44x | Increase 10% |
+| TikTok Ads | ~$39.4K | $309.5K | ~7.85x | Hold until tracking is checked |
+| Snapchat Ads | ~$9.1K | $64.2K | 7.09x | Test a 15% reduction |
 
 - **TikTok tracking gap:** Shopify shows 3,990 orders from TikTok-mapped landing pages, while GA4 credits TikTok with 676 transactions. The gap held in July, August and September.
 - **CRM coverage:** 35.4% of 1,315 leads have no campaign value. Paid leads are complete; Direct and Organic are not.
+
+## GA4 funnel (Nov 2020 to Jan 2021)
+
+![GA4 funnel analysis](Dashboard/page1.png)
+
+- The biggest drop is from product view to add-to-cart: about 61K users view and only 20.47% add to cart.
+- Paid Search has the highest drop-off at that step (80.85%), though all channels sit close, between 78.5% and 80.9%.
+- Overall view-to-purchase conversion is 4.7%. Referral is strongest at 5.21%.
 
 ## Approach
 
@@ -41,7 +53,7 @@ Investigate TikTok tracking, improve campaign tagging, and set up consistent rep
 ```
 SQL/         queries
 Data/        sample CSV files
-Dashboard/   Power BI file
+Dashboard/   Power BI file and screenshots
 NorthPeak_Q3_2026_Executive_Summary.pdf
 README.md
 ```
