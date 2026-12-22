@@ -4,7 +4,7 @@
 
 Ad platforms, GA4, Shopify and the CRM rarely agree. This case study reconciles them for a fictional DTC wellness brand (Q3 2026, sample data) and recommends a Q4 budget.
 
-**[Video walkthrough](ADD_LOOM_LINK)**
+**[Video walkthrough](https://www.loom.com/share/ceac8d57aff242d08a73fd338bb9150c)**
 
 ![Cross-platform performance](Dashboard/page2.png)
 
