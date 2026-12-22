@@ -24,6 +24,10 @@ Ad platforms, GA4, Shopify and the CRM rarely agree. This case study reconciles 
 
 ## GA4 funnel (Nov 2020 to Jan 2021)
 
+Built in BigQuery on the public dataset `bigquery-public-data.ga4_obfuscated_sample_ecommerce`.
+
+Outputs: [Daily channel performance](Result/q1_daily_channel_performance.csv.csv) · [Funnel](Result/q2_funnel.csv.csv) · [Funnel by channel](Result/q3_funnel_by_channel.csv.csv)
+
 ![GA4 funnel analysis](Dashboard/page1.png)
 
 - The biggest drop is from product view to add-to-cart: about 61K users view and only 20.47% add to cart.
@@ -51,7 +55,8 @@ Investigate TikTok tracking, improve campaign tagging, and set up consistent rep
 ## Repository structure
 
 ```
-SQL/         queries
+SQL/         Part 2 reconciliation query
+Result/      GA4 funnel outputs
 Data/        sample CSV files
 Dashboard/   Power BI file and screenshots
 NorthPeak_Q3_2026_Executive_Summary.pdf
